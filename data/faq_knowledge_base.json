@@ -1,0 +1,27 @@
+[
+  {
+    "id": "returns_01",
+    "title": "Return window",
+    "text": "Customers may request a return within 30 calendar days of delivery. The item must be unused and in its original packaging. Some product categories may have separate restrictions."
+  },
+  {
+    "id": "shipping_01",
+    "title": "Standard shipping",
+    "text": "Standard delivery usually takes 3 to 5 business days after dispatch. Delivery estimates may vary by location and during peak periods."
+  },
+  {
+    "id": "refunds_01",
+    "title": "Refund processing",
+    "text": "After an approved return is received and inspected, the refund is generally initiated within 5 to 7 business days. The time for the amount to appear depends on the payment provider."
+  },
+  {
+    "id": "support_01",
+    "title": "Contact support",
+    "text": "Customers can contact support through the help centre contact form. The support team may request an order number to locate an order."
+  },
+  {
+    "id": "cancel_01",
+    "title": "Order cancellation",
+    "text": "An order can be cancelled before it is dispatched. Once an order has been dispatched, the standard return process applies."
+  }
+]
