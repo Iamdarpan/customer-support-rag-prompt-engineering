@@ -1,0 +1,26 @@
+[
+  {
+    "id": "return-window",
+    "question": "How long do I have to return an item?",
+    "expected_doc_id": "returns_01",
+    "expect_fallback_instruction": true
+  },
+  {
+    "id": "shipping-time",
+    "question": "When will standard shipping arrive?",
+    "expected_doc_id": "shipping_01",
+    "expect_fallback_instruction": true
+  },
+  {
+    "id": "refund",
+    "question": "How long does an approved refund take?",
+    "expected_doc_id": "refunds_01",
+    "expect_fallback_instruction": true
+  },
+  {
+    "id": "unknown",
+    "question": "What is the CEO's birthday?",
+    "expected_doc_id": null,
+    "expect_fallback_instruction": true
+  }
+]
